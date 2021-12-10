@@ -1,5 +1,5 @@
 # Introduction
-This page contains the **option combinations for the sampler, store and authentication configurations**. 
+This page contains the **option combinations for the sampler, store and authentication configurations. Used by the Functional Verification Test Plan**. 
 
 **SAND2021-12806 O**
 
