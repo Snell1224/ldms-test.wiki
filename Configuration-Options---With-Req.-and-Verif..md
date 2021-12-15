@@ -30,15 +30,15 @@ This page contains the **option combinations for the sampler, store and authenti
     * **Incomplete:** 
 
 ## [appinfo](https://github.com/ovis-hpc/ovis/blob/OVIS-4/ldms/src/sampler/appinfo.c)
-| Options for \<metric type\>                                                      | Assertion | Results | Description  |
-|----------------------------------------------------------------------------------|-----------|---------|--------------|
-| metrics=\<metric name\>:appname                                                  |           |         |              |
-| metrics=\<metric name\>:jobid                                                    |           |         |              |
-| metrics=\<metric name\>:username                                                 |           |         |              |
-| metrics=\<metric name\>:appname, \<metric name\>:jobid                           |           |         |              |
-| metrics=\<metric name\>:appname, \<metric name\>:username                        |           |         |              |
-| metrics=\<metric name\>:jobid, \<metric name\>:username                          |           |         |              |
-| metrics=\<metric name\>:appname, \<metric name\>:jobid, \<metric name\>:username |           |         |              |
+| Options for \<metric type\>                                                      | Requirement                                                              | Assertion | Results | Verification |
+|----------------------------------------------------------------------------------|---------------------------------------------------------------------------|-----------|---------|--------------|
+| metrics=\<metric name\>:appname                                                  | Sample the application name of the given metric name.                     |           |         |              |
+| metrics=\<metric name\>:jobid                                                    | Sample the jobid  of the given metric name.                               |           |         |              |
+| metrics=\<metric name\>:username                                                 | Sample the username of the given metric name.                             |           |         |              |
+| metrics=\<metric name\>:appname, \<metric name\>:jobid                           | Sample the application name and jobid of the given metric name.           |           |         |              |
+| metrics=\<metric name\>:appname, \<metric name\>:username                        | Sample the application name and username of the given metric name.        |           |         |              |
+| metrics=\<metric name\>:jobid, \<metric name\>:username                          | Sample the jobid and username of the given metric name.                   |           |         |              |
+| metrics=\<metric name\>:appname, \<metric name\>:jobid, \<metric name\>:username | Sample the application name, jobid and username of the given metric name. |           |         |              |
 
 * **Total Assertions:**
     * **Passed:**
